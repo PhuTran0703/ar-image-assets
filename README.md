@@ -41,7 +41,7 @@ Mỗi ảnh thuộc một trong 3 loại, khai báo trong `access.json`:
 - `ad`: xem quảng cáo để mở vĩnh viễn (Premium mở luôn).
 - `premium`: chỉ mở khi mua Premium.
 
-Ảnh **không có** trong `access.json` được app tự chia theo vị trí trong chủ đề (40% free / 35% ad / 25% premium, xen kẽ, 2 ảnh đầu free). Giá trị sai hoặc path không tồn tại bị bỏ qua (xem log của Action). Cú pháp giống `titles.json`: dòng cuối không có dấu phẩy.
+Tỷ lệ hiện tại ở mỗi chủ đề: khoảng **5% free / 45% ad / 50% premium**. Ảnh free nằm ở đầu chủ đề, phần còn lại ad và premium xen kẽ nhau. Ảnh **không có** trong `access.json` được app tự chia theo vị trí trong chủ đề (mỗi 20 ảnh: 1 free đứng đầu, 9 ad, 10 premium xen kẽ). Giá trị sai hoặc path không tồn tại bị bỏ qua (xem log của Action). Cú pháp giống `titles.json`: dòng cuối không có dấu phẩy.
 
 ### 3b. Dịch tên hiển thị (tuỳ chọn)
 
