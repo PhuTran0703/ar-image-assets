@@ -17,6 +17,14 @@ Chép ảnh vào `images/<Chủ đề>/`:
 
 Chỉ dùng `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, đặt trực tiếp trong thư mục chủ đề (không tạo thư mục con).
 
+**Nên dùng `.webp`:** nhẹ hơn PNG khoảng 85–90%, nhìn không khác, giúp giữ repo dưới giới hạn 1 GB và băng thông dưới 100 GB/tháng của GitHub Pages. Đổi trước khi chép (cần `brew install webp`):
+
+```sh
+cwebp -q 90 -alpha_q 100 -m 6 "anh.png" -o "anh.webp"
+```
+
+Không đổi đuôi ảnh đã có trên repo (`.png` ↔ `.webp`) nếu không cần: app dùng path ảnh làm id (yêu thích, ảnh đã mở bằng quảng cáo…). App bản sau 1.1.0 tự chuyển id khi ảnh đổi từ PNG/JPG sang WebP cùng tên; Action cũng giữ nguyên ngày thêm ảnh trong trường hợp này.
+
 ### 2. Đặt tên hiển thị
 
 Thêm một dòng cho mỗi ảnh vào `titles.json`:
